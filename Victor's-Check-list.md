@@ -1,2 +1,2 @@
--[ ] Find a quiet place :)
--[ ] Tool for sharing text with partner
+- [ ] Find a quiet place :)
+- [ ] Tool for sharing text with partner

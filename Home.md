@@ -1,38 +1,14 @@
-Setup
-=====
-
-- 1280 x 800
-- key frame interval 2
-- 60 FPS
-- 720p
+# Setup
 
 Todo: https://github.com/datakurre/voltolive2021/projects/1
 
+## Resolution
 
-https://asciiflow.com/ (Export => ASCII basic set)
+* 1280 x 800 (720p adapted)
+* key frame interval 2
+* 60 FPS
 
-```
-frontpage
-+----------------------------------------+
-|                                        |
-|                                        |
-|                                        |
-| feature                                |
-|                                        |
-|                                        |
-|                                        |
-+----------------------------------------+
+## Tools
 
-+----------------------------------------+
-| type to search                         |
-+----------------------------------------+
+* https://asciiflow.com/ (Export => ASCII basic set)
 
-+-----------+ +------------+ +-----------+
-|           | |            | |           |
-| feat      | | feat       | | feat      |
-|           | |            | |           |
-|           | |            | |           |
-|           | |            | |           |
-|           | |            | |           |
-+-----------+ +------------+ +-----------+
-```

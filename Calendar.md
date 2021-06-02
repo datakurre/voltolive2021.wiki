@@ -1,7 +1,9 @@
 # Calendar
 
-## Unscheduled (17.-21.5.)
+## First session
 
-* bootstrapping a Volto site
-* setting up VSCode
-* mandatory add-ons (?)
+* Where to start? Where's the best documentation?
+* How to boostrap a Volto project?
+* What are the recommended add-ons to start with?
+* How to customize a logo?
+* How to customize colors?

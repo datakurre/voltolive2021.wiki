@@ -10,5 +10,5 @@ Todo: https://github.com/datakurre/voltolive2021/projects/1
 
 ## Tools
 
-* https://asciiflow.com/ (Export => ASCII basic set)
+* https://asciiflow.com/ (Export => ASCII extended set to support pasting back)
 
